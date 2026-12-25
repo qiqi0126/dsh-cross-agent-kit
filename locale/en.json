@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cross-agent kit",
+    "description": "Adds a Trans agent preset, lossless session migration between agents, a shared memory store, and enables cross-session messaging."
+  }
+}

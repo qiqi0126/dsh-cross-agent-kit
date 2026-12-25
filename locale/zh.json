@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "跨 Agent 工具包",
+    "description": "新增 Trans Agent 预设、跨 Agent 无损会话迁移、跨会话共享记忆，并启用会话之间的双向消息。"
+  }
+}

@@ -527,3 +527,11 @@ Released under the [MIT License](LICENSE). Copyright © 2026 qiqi0126.
 ### Disclaimer
 
 This plugin creates session branches, changes the model route of existing sessions and enables cross-session messaging; shared memory and audit logs are stored locally in plaintext. Users should back up important sessions and data themselves and ensure that cross-session messaging and model switching comply with the rules of their environment. The authors accept no liability for loss caused by configuration conflicts, DSH upgrades, incomplete migrations, mis-sent messages or data loss.
+
+---
+
+## 更多项目 · More Projects
+
+**qiqi0126** 持续发布 DeepSeek Harness 插件、Windows 桌面自动化、Agent 技能与独立游戏。浏览全部项目与中英双语介绍：[github.com/qiqi0126](https://github.com/qiqi0126)
+
+**qiqi0126** keeps shipping DeepSeek Harness plugins, Windows desktop automation, agent skills and indie games. Browse every project with bilingual docs at [github.com/qiqi0126](https://github.com/qiqi0126).
